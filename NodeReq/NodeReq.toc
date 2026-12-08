@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: NodeReq
+## Notes: Hold Shift over an ore or herb to see the skill it needs.
+## Version: 1.0.0
+## OptionalDeps: GatherMate2
+
+Data.lua
+NodeReq.lua
